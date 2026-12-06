@@ -7,6 +7,11 @@ A deterministic, high-throughput fixed-income pricing engine written in pure Pyt
 paise, every price is computed in `decimal128`, and the whole result set carries a SHA-256
 digest that is reproducible across processes, hosts and thread counts.
 
+**Live report:** <https://ayushi-2564.github.io/yubi-challenge-bond-pricing/> - a static
+snapshot of a complete `python run.py` run (KPIs, invariant table, benchmarks, positions),
+served by GitHub Pages from `docs/`. It is plain HTML with no external requests, no server
+and no database, so it loads unchanged on any host, at any date.
+
 ---
 
 ## One-command execution
