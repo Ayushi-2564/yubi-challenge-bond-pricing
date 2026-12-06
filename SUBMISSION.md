@@ -1,7 +1,7 @@
 # Problem 1 — High-Precision Bond Pricing Engine
 
 Candidate Name: Ayushi Chauhan
-Institution & Roll Identifier: [VIT Bhopal University | 23BAI10370]
+Institution Institution & Roll Identifier: [VIT Bhopal University | 23BAI10370] Roll Identifier: VIT Bhopal University | 23BAI10370
 GitHub Repository Link: https://github.com/Ayushi-2564/yubi-challenge-bond-pricing
 Target Commit Hash: e3a51c12321e3b55979c984e57bae724d9fe40fc
 
