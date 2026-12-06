@@ -1,0 +1,475 @@
+{
+  "schema_version": 1,
+  "market": {
+    "as_of": "2026-12-06",
+    "settlement_lag_days": 1,
+    "currency": "INR",
+    "calendar": {
+      "name": "IN-NSE"
+    },
+    "curve": {
+      "anchor": "2026-12-06",
+      "interpolation": "log_linear_df",
+      "label": "INR-SOV-ZERO",
+      "pillars": [
+        {
+          "tenor_years": "0.25",
+          "rate": "0.0642"
+        },
+        {
+          "tenor_years": "0.50",
+          "rate": "0.0650"
+        },
+        {
+          "tenor_years": "1",
+          "rate": "0.0660"
+        },
+        {
+          "tenor_years": "2",
+          "rate": "0.0672"
+        },
+        {
+          "tenor_years": "3",
+          "rate": "0.0680"
+        },
+        {
+          "tenor_years": "5",
+          "rate": "0.0692"
+        },
+        {
+          "tenor_years": "7",
+          "rate": "0.0700"
+        },
+        {
+          "tenor_years": "10",
+          "rate": "0.0708"
+        },
+        {
+          "tenor_years": "15",
+          "rate": "0.0714"
+        },
+        {
+          "tenor_years": "20",
+          "rate": "0.0717"
+        },
+        {
+          "tenor_years": "30",
+          "rate": "0.0721"
+        }
+      ]
+    }
+  },
+  "bonds": [
+    {
+      "instrument_id": "YUBI_FIN_01-00000",
+      "issuer": "Yubi Finance Ltd",
+      "coupon_rate": "0",
+      "frequency": 4,
+      "issue_date": "2019-03-02",
+      "maturity": "2051-10-16",
+      "day_count": "ACT/ACT",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 179,
+      "credit_spread_bp": "175.0000",
+      "eom": false,
+      "amortization": [
+        {
+          "after_coupon": 43,
+          "percent": "34"
+        },
+        {
+          "after_coupon": 87,
+          "percent": "33"
+        }
+      ]
+    },
+    {
+      "instrument_id": "YUBI_FIN_02-00001",
+      "issuer": "Yubi Housing Finance",
+      "coupon_rate": "0.067400",
+      "frequency": 2,
+      "issue_date": "2019-07-08",
+      "maturity": "2027-12-02",
+      "day_count": "ACT/365F",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 165,
+      "credit_spread_bp": "15.0000",
+      "eom": false,
+      "amortization": []
+    },
+    {
+      "instrument_id": "NBFC_ALPHA-00002",
+      "issuer": "Alpha Capital NBFC",
+      "coupon_rate": "0.1069",
+      "frequency": 4,
+      "issue_date": "2015-01-03",
+      "maturity": "2046-11-19",
+      "day_count": "ACT/365F",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 105,
+      "credit_spread_bp": "325.0000",
+      "eom": false,
+      "amortization": []
+    },
+    {
+      "instrument_id": "NBFC_BETA-00003",
+      "issuer": "Beta Credits",
+      "coupon_rate": "0.0701",
+      "frequency": 1,
+      "issue_date": "2020-08-02",
+      "maturity": "2029-01-31",
+      "day_count": "ACT/365F",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 181,
+      "credit_spread_bp": "40.000",
+      "eom": false,
+      "amortization": []
+    },
+    {
+      "instrument_id": "HFC_GAMMA-00004",
+      "issuer": "Gamma Housing",
+      "coupon_rate": "0.07583333333333333333333333333",
+      "frequency": 4,
+      "issue_date": "2020-12-18",
+      "maturity": "2034-08-11",
+      "day_count": "ACT/ACT",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 264,
+      "credit_spread_bp": "40.000",
+      "eom": false,
+      "amortization": []
+    },
+    {
+      "instrument_id": "CORP_DELTA-00005",
+      "issuer": "Delta Industries",
+      "coupon_rate": "0.0777",
+      "frequency": 4,
+      "issue_date": "2024-09-07",
+      "maturity": "2056-10-20",
+      "day_count": "ACT/365F",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 397,
+      "credit_spread_bp": "55.0000",
+      "eom": true,
+      "amortization": []
+    },
+    {
+      "instrument_id": "CORP_EPSILON-00006",
+      "issuer": "Epsilon Energy",
+      "coupon_rate": "0.0831",
+      "frequency": 1,
+      "issue_date": "2019-07-01",
+      "maturity": "2033-09-02",
+      "day_count": "ACT/ACT",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 376,
+      "credit_spread_bp": "140.000",
+      "eom": false,
+      "amortization": []
+    },
+    {
+      "instrument_id": "CORP_ZETA-00007",
+      "issuer": "Zeta Infra",
+      "coupon_rate": "0.0874",
+      "frequency": 1,
+      "issue_date": "2022-09-25",
+      "maturity": "2056-08-14",
+      "day_count": "ACT/ACT",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 142,
+      "credit_spread_bp": "210.000",
+      "eom": true,
+      "amortization": []
+    },
+    {
+      "instrument_id": "CORP_ETA-00008",
+      "issuer": "Eta Logistics",
+      "coupon_rate": "0.07133333333333333333333333333",
+      "frequency": 1,
+      "issue_date": "2015-11-01",
+      "maturity": "2034-10-30",
+      "day_count": "ACT/ACT",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 29,
+      "credit_spread_bp": "25.0000",
+      "eom": true,
+      "amortization": []
+    },
+    {
+      "instrument_id": "CORP_THETA-00009",
+      "issuer": "Theta Retail",
+      "coupon_rate": "0.0732",
+      "frequency": 1,
+      "issue_date": "2023-01-21",
+      "maturity": "2056-09-01",
+      "day_count": "ACT/ACT",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 390,
+      "credit_spread_bp": "15.0000",
+      "eom": false,
+      "amortization": []
+    },
+    {
+      "instrument_id": "PSU_IOTA-00010",
+      "issuer": "Iota Power (PSU)",
+      "coupon_rate": "0.0893",
+      "frequency": 1,
+      "issue_date": "2017-07-13",
+      "maturity": "2033-10-07",
+      "day_count": "ACT/365F",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 95,
+      "credit_spread_bp": "210.000",
+      "eom": false,
+      "amortization": []
+    },
+    {
+      "instrument_id": "PSU_KAPPA-00011",
+      "issuer": "Kappa Rail (PSU)",
+      "coupon_rate": "0.06786666666666666666666666667",
+      "frequency": 2,
+      "issue_date": "2022-02-12",
+      "maturity": "2032-12-24",
+      "day_count": "ACT/365F",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 310,
+      "credit_spread_bp": "15.0000",
+      "eom": false,
+      "amortization": [
+        {
+          "after_coupon": 7,
+          "percent": "34"
+        },
+        {
+          "after_coupon": 14,
+          "percent": "33"
+        }
+      ]
+    },
+    {
+      "instrument_id": "YUBI_FIN_01-00012",
+      "issuer": "Yubi Finance Ltd",
+      "coupon_rate": "0.0924",
+      "frequency": 4,
+      "issue_date": "2021-01-20",
+      "maturity": "2036-11-21",
+      "day_count": "ACT/360",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 387,
+      "credit_spread_bp": "210.000",
+      "eom": false,
+      "amortization": []
+    },
+    {
+      "instrument_id": "YUBI_FIN_02-00013",
+      "issuer": "Yubi Housing Finance",
+      "coupon_rate": "0.0849",
+      "frequency": 4,
+      "issue_date": "2025-05-12",
+      "maturity": "2029-03-23",
+      "day_count": "ACT/365F",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 377,
+      "credit_spread_bp": "210.000",
+      "eom": false,
+      "amortization": []
+    },
+    {
+      "instrument_id": "NBFC_ALPHA-00014",
+      "issuer": "Alpha Capital NBFC",
+      "coupon_rate": "0.0735",
+      "frequency": 1,
+      "issue_date": "2017-08-23",
+      "maturity": "2042-01-28",
+      "day_count": "ACT/ACT",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 260,
+      "credit_spread_bp": "15.0000",
+      "eom": false,
+      "amortization": []
+    },
+    {
+      "instrument_id": "NBFC_BETA-00015",
+      "issuer": "Beta Credits",
+      "coupon_rate": "0.08396666666666666666666666667",
+      "frequency": 2,
+      "issue_date": "2018-12-24",
+      "maturity": "2032-08-06",
+      "day_count": "ACT/360",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 154,
+      "credit_spread_bp": "85.0000",
+      "eom": false,
+      "amortization": []
+    },
+    {
+      "instrument_id": "HFC_GAMMA-00016",
+      "issuer": "Gamma Housing",
+      "coupon_rate": "0.08554",
+      "frequency": 4,
+      "issue_date": "2018-08-08",
+      "maturity": "2052-02-19",
+      "day_count": "30/360",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 61,
+      "credit_spread_bp": "140.000",
+      "eom": false,
+      "amortization": []
+    },
+    {
+      "instrument_id": "CORP_DELTA-00017",
+      "issuer": "Delta Industries",
+      "coupon_rate": "0.0853",
+      "frequency": 4,
+      "issue_date": "2015-05-13",
+      "maturity": "2033-08-19",
+      "day_count": "ACT/365F",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 58,
+      "credit_spread_bp": "110.000",
+      "eom": false,
+      "amortization": []
+    },
+    {
+      "instrument_id": "CORP_EPSILON-00018",
+      "issuer": "Epsilon Energy",
+      "coupon_rate": "0.0836",
+      "frequency": 4,
+      "issue_date": "2024-08-30",
+      "maturity": "2028-11-07",
+      "day_count": "ACT/ACT",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 70,
+      "credit_spread_bp": "210.000",
+      "eom": false,
+      "amortization": []
+    },
+    {
+      "instrument_id": "CORP_ZETA-00019",
+      "issuer": "Zeta Infra",
+      "coupon_rate": "0.0790",
+      "frequency": 1,
+      "issue_date": "2022-01-20",
+      "maturity": "2030-01-04",
+      "day_count": "30/360",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 29,
+      "credit_spread_bp": "85.0000",
+      "eom": false,
+      "amortization": []
+    },
+    {
+      "instrument_id": "CORP_ETA-00020",
+      "issuer": "Eta Logistics",
+      "coupon_rate": "0.09010",
+      "frequency": 1,
+      "issue_date": "2019-08-27",
+      "maturity": "2039-03-04",
+      "day_count": "ACT/ACT",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 236,
+      "credit_spread_bp": "140.000",
+      "eom": false,
+      "amortization": []
+    },
+    {
+      "instrument_id": "CORP_THETA-00021",
+      "issuer": "Theta Retail",
+      "coupon_rate": "0.0775",
+      "frequency": 4,
+      "issue_date": "2021-01-13",
+      "maturity": "2031-12-16",
+      "day_count": "ACT/ACT",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 85,
+      "credit_spread_bp": "140.000",
+      "eom": true,
+      "amortization": []
+    },
+    {
+      "instrument_id": "PSU_IOTA-00022",
+      "issuer": "Iota Power (PSU)",
+      "coupon_rate": "0.0726",
+      "frequency": 2,
+      "issue_date": "2018-09-14",
+      "maturity": "2030-03-06",
+      "day_count": "ACT/ACT",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 382,
+      "credit_spread_bp": "70.000",
+      "eom": false,
+      "amortization": [
+        {
+          "after_coupon": 7,
+          "percent": "34"
+        },
+        {
+          "after_coupon": 15,
+          "percent": "33"
+        }
+      ]
+    },
+    {
+      "instrument_id": "PSU_KAPPA-00023",
+      "issuer": "Kappa Rail (PSU)",
+      "coupon_rate": "0",
+      "frequency": 4,
+      "issue_date": "2019-06-27",
+      "maturity": "2032-03-12",
+      "day_count": "ACT/ACT",
+      "business_day_convention": "MF",
+      "currency": "INR",
+      "face_paise": 10000,
+      "units": 173,
+      "credit_spread_bp": "85.0000",
+      "eom": true,
+      "amortization": []
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[build-system]
+# Pinned so that a build (wheel/sdist) is reproducible. The project itself has
+# zero runtime dependencies, which is what lets `python run.py` work with no
+# install step and no network access.
+requires = ["setuptools==75.1.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yubi-bond"
+version = "1.0.0"
+description = "Deterministic, high-throughput bond pricing engine (Yubi Campus Challenge, Problem 1)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary — challenge submission" }
+dependencies = []
+
+[project.scripts]
+yubi-bond = "yubi_bond.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+packages = ["yubi_bond"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

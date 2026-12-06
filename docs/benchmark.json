@@ -1,0 +1,36 @@
+{
+  "instrument_count": 1000,
+  "settlement": "2026-12-07",
+  "engine": {
+    "bonds": 1000,
+    "elapsed_s": 3.9497071,
+    "bonds_per_second": 253.18333098674583,
+    "microseconds_per_bond": 3949.7071,
+    "workers": 1,
+    "output_hash": "403b2f00923d07fcfbc3b9a75d7dd74a4b5f360ed14ad761f2474a3299e702a1"
+  },
+  "latency_microseconds": {
+    "samples": 200,
+    "p50": 3254.3,
+    "p95": 10802.8,
+    "p99": 12377.9,
+    "max": 12562.3
+  },
+  "fast_path": {
+    "bonds": 200,
+    "bonds_per_second": 6813.752878810591,
+    "speedup_vs_exact": 26.91232812308363,
+    "max_price_diff": 5.684341886080802e-14,
+    "max_yield_diff": 7.632783294297951e-15
+  },
+  "cold_path_baseline": {
+    "bonds": 400,
+    "bonds_per_second": 45.23626096156593,
+    "speedup": 5.596911097534297
+  },
+  "scenario_pnl_paise": {
+    "down_100bp": 119920334.09566407,
+    "up_100bp": -107244132.75975594,
+    "base_paise": 1923250602.8093185
+  }
+}
