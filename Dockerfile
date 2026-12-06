@@ -9,7 +9,7 @@ FROM python:3.12.7-slim-bookworm
 
 LABEL org.opencontainers.image.title="yubi-challenge-bond-pricing" \
       org.opencontainers.image.description="Deterministic decimal128 bond pricing engine (Yubi Campus Challenge, Problem 1)" \
-      org.opencontainers.image.source="https://github.com/<your-handle>/yubi-challenge-bond-pricing"
+      org.opencontainers.image.source="https://github.com/Ayushi-2564/yubi-challenge-bond-pricing"
 
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
